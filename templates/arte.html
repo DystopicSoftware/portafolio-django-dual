@@ -1,6 +1,11 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block title %}Arte Sonoro{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/arte.css' %}">
+{% endblock %}
 
 {% block content %}
     <h1>Exploración Sonora y Síntesis</h1>

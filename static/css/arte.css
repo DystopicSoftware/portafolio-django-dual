@@ -1,0 +1,32 @@
+/* --- ESTILOS EXCLUSIVOS PARA ARTE SONORO --- */
+
+/* Sobrescribimos el fondo solo para esta página con un degradado sutil */
+body {
+    background: radial-gradient(circle at top right, #2a0a18, var(--color-fondo));
+    background-attachment: fixed;
+}
+
+/* Le damos un brillo estilo "neón" a los títulos */
+h1 {
+    color: var(--acento-arte);
+    text-shadow: 0 0 10px rgba(255, 123, 114, 0.4);
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+/* Estilo para las listas (tus proyectos de Faust y síntesis) */
+ul {
+    list-style-type: square;
+    color: #e0e0e0;
+}
+
+li::marker {
+    color: var(--acento-arte);
+    font-size: 1.2em;
+}
+
+/* Un pequeño toque a los párrafos para que parezcan descripciones de plugins */
+p {
+    font-style: italic;
+    color: #a0a0a0;
+}
