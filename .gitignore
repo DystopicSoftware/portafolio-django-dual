@@ -1,0 +1,13 @@
+# Entornos virtuales
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Base de datos local de Django (opcional, pero buena práctica)
+db.sqlite3
+
+# Archivos de VS Code
+.vscode/
